@@ -127,5 +127,5 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 <img width="800" height="800" alt="HYd00iKa4AA6KWR" src="https://github.com/user-attachments/assets/50ab1248-db8f-4332-90d8-bfa241962b5b" />
 
- $\text{\color{#B48C71}HAPPY CHRISTMAS GUYSS HII GUYS IM SO EXCITED GUYS!!}$
+ $\text{\color{#B48C71}HAPPY CHRISTMAS GUYSS HII GUYS IM SO EXCITED GUYS!! COLOR MY [🌲](https://colormytree.me/2026/01M91Q1GBYMKCXW4E05SJM1TP4) !!!}$
 
