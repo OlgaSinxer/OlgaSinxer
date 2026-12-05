@@ -120,13 +120,11 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 </details>
 
 
- $\text{\color{#B48C71}THIS IS US!! AWWW I LUV YU GUYS/P X3!!! WE HAVE BEEN SOOOOOO MUCH FUNN!!!}$
-<img width="532" height="332" alt="Screenshot 2026-10-12 200130" src="https://github.com/user-attachments/assets/e48f329a-671e-430a-9983-b1fa83c60b77" />
 
-<img width="1704" height="188" alt="tumblr_bdcf78c1ace43c6193b2ef85c3012019_d73fa90a_2048" src="https://github.com/user-attachments/assets/1cdd16ac-576b-46a6-816b-fbb1618abe1c" />
 
 <img width="500" height="500" alt="HYd00iKa4AA6KWR" src="https://github.com/user-attachments/assets/50ab1248-db8f-4332-90d8-bfa241962b5b" />
 
 
  $\text{\color{#B48C71}HAPPY CHRISTMAS GUYSS HII GUYS IM SO EXCITED GUYS!! COLOR MY}$ [TREE 🌲](https://colormytree.me/2026/01M91Q1GBYMKCXW4E05SJM1TP4) 
 
+<img width="1704" height="188" alt="tumblr_bdcf78c1ace43c6193b2ef85c3012019_d73fa90a_2048" src="https://github.com/user-attachments/assets/1cdd16ac-576b-46a6-816b-fbb1618abe1c" />
