@@ -67,7 +67,7 @@ $\text{\color{#B27F60}I'm not gud enough at comfortin ppl, but I will try my bes
 <details>
 <summary> $\text{\color{#A77659} All of my potential friends !}$ </summary><br>
  
-[Nyan](https://github.com/lntersex) / [M40W](https://github.com/VArtfultrust) / [Abble](https://github.com/midnightstati) / [Khutas the cutie](https://github.com/flowerseasalt)
+[M40W](https://github.com/VArtfultrust) / [Abble](https://github.com/midnightstati) / [Khutas the cutie](https://github.com/flowerseasalt)
 
 [Andre](https://github.com/andreslopper) / [Num1 yapper](https://github.com/NikaMokochi) / [Sugar](https://github.com/2000SKUNK) / [Sixty](https://github.com/Deivydoestutorialz33) / [HELLOU Ayumii](https://github.com/Cuddling-Encouraged-heavily-Dnc) / [Shellyz](https://github.com/ShellzyFossilzianz) / [The Vampire](https://github.com/kittydummy)  
 </details>
