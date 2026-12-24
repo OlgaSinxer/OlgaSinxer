@@ -80,18 +80,12 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 <details>
 <summary> $\text{\color{#855C5A} Nominations collectin! Old one removed.}$ </summary><br>
- 
-<img width="286" height="30" alt="Screenshot 2026-08-25 093743" src="https://github.com/user-attachments/assets/e474f1b4-1174-4e19-928b-0adcebbbbcd0" />
-
-<img width="296" height="35" alt="Screenshot 2026-09-05 080141" src="https://github.com/user-attachments/assets/8a3af27a-c8ea-4fbd-9da8-4883bbb48de2" />
 
 <img width="295" height="54" alt="Screenshot 2026-08-04 171602" src="https://github.com/user-attachments/assets/b5ebeade-0555-4ce6-8902-87305ad293b7" />
 
 <img width="405" height="34" alt="Screenshot 2026-09-06 071050" src="https://github.com/user-attachments/assets/bc7f30ed-3f24-4494-8ce2-9e99ffb82251" />
 
 <img width="323" height="21" alt="Screenshot 2026-09-16 170608" src="https://github.com/user-attachments/assets/4098c231-684f-49e3-a761-d8ece621b2f8" />
-
-<img width="323" height="45" alt="Screenshot 2026-09-22 194839" src="https://github.com/user-attachments/assets/67e24ccc-8db1-4398-9324-e7716b718e94" />
 
 <img width="852" height="50" alt="Screenshot 2026-09-25 145320" src="https://github.com/user-attachments/assets/f2559086-cdb7-4f1b-81c2-eac0b3e5e80d" />
 
