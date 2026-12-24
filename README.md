@@ -79,36 +79,21 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 
 <details>
-<summary> $\text{\color{#855C5A} Nominations collectin! That Beatzzpurminotes one r nominated before SEILDIRECTORY cancelled (I do NOT support Scary Gary).}$ </summary><br>
-<img width="421" height="39" alt="Screenshot 2026-08-25 093652" src="https://github.com/user-attachments/assets/a6713cbd-6bcc-4c5e-939b-444f7d2c80e2" />
-
+<summary> $\text{\color{#855C5A} Nominations collectin! Old one removed.}$ </summary><br>
+ 
 <img width="286" height="30" alt="Screenshot 2026-08-25 093743" src="https://github.com/user-attachments/assets/e474f1b4-1174-4e19-928b-0adcebbbbcd0" />
-
-<img width="395" height="38" alt="Screenshot 2026-09-05 080129" src="https://github.com/user-attachments/assets/91911a07-d501-4ae5-ab93-c31472c8f976" /> <--Also khown as Num.1 Natural Intelligence shipper!
 
 <img width="296" height="35" alt="Screenshot 2026-09-05 080141" src="https://github.com/user-attachments/assets/8a3af27a-c8ea-4fbd-9da8-4883bbb48de2" />
 
 <img width="295" height="54" alt="Screenshot 2026-08-04 171602" src="https://github.com/user-attachments/assets/b5ebeade-0555-4ce6-8902-87305ad293b7" />
 
-<img width="403" height="37" alt="Screenshot 2026-08-26 174417" src="https://github.com/user-attachments/assets/c5e83fac-8e9e-4a82-9c37-939c0389f24d" />
-
-<img width="454" height="26" alt="Screenshot 2026-09-05 212324" src="https://github.com/user-attachments/assets/1e022968-8fbc-44b0-9a5d-751327960de0" />
-
-<img width="863" height="60" alt="Screenshot 2026-09-05 212316" src="https://github.com/user-attachments/assets/f9a94b66-62eb-43ad-ba34-8cf368f93fd2" />
-
 <img width="405" height="34" alt="Screenshot 2026-09-06 071050" src="https://github.com/user-attachments/assets/bc7f30ed-3f24-4494-8ce2-9e99ffb82251" />
-
-<img width="332" height="33" alt="Screenshot 2026-09-15 115803" src="https://github.com/user-attachments/assets/7587ed3f-e167-4ae6-8f21-74825fef0e51" />
 
 <img width="323" height="21" alt="Screenshot 2026-09-16 170608" src="https://github.com/user-attachments/assets/4098c231-684f-49e3-a761-d8ece621b2f8" />
 
 <img width="323" height="45" alt="Screenshot 2026-09-22 194839" src="https://github.com/user-attachments/assets/67e24ccc-8db1-4398-9324-e7716b718e94" />
 
 <img width="852" height="50" alt="Screenshot 2026-09-25 145320" src="https://github.com/user-attachments/assets/f2559086-cdb7-4f1b-81c2-eac0b3e5e80d" />
-
-<img width="248" height="41" alt="Screenshot 2026-09-26 124255" src="https://github.com/user-attachments/assets/e165ce14-36f8-423b-8690-132a23c38689" />
-
-<img width="618" height="78" alt="Screenshot 2026-09-30 140630" src="https://github.com/user-attachments/assets/83920db1-3403-42f1-b8ff-92810a193686" />
 
 <img width="706" height="112" alt="Screenshot 2026-10-01 135632" src="https://github.com/user-attachments/assets/714ffdb9-f66a-4754-aa18-2e3348a48098" />
 
@@ -118,7 +103,7 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 <img width="614" height="66" alt="Screenshot 2026-11-02 193022" src="https://github.com/user-attachments/assets/9b3d76dd-6189-4ee7-bff5-35954ad4e8d6" />
 
-<img width="303" height="56" alt="Screenshot 2026-12-24 122854" src="https://github.com/user-attachments/assets/2dd73b2d-3c07-4169-88ed-d58535a994aa" />
+<img width="302" height="43" alt="Screenshot 2026-12-24 123226" src="https://github.com/user-attachments/assets/330d2dfd-364d-4ca0-b99f-bd3a1e2c21a2" />
 
 <img width="324" height="29" alt="Screenshot 2026-12-24 123015" src="https://github.com/user-attachments/assets/a4b627a6-3da0-47aa-90ba-91913e325c12" />
 
