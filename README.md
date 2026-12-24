@@ -79,7 +79,7 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 
 <details>
-<summary> $\text{\color{#855C5A} Tyy for nominations! That Beatzzpurminotes one r nominated before SEILDIRECTORY cancelled.}$ </summary><br>
+<summary> $\text{\color{#855C5A} Nominations collectin! That Beatzzpurminotes one r nominated before SEILDIRECTORY cancelled (I do NOT support Scary Gary).}$ </summary><br>
 <img width="421" height="39" alt="Screenshot 2026-08-25 093652" src="https://github.com/user-attachments/assets/a6713cbd-6bcc-4c5e-939b-444f7d2c80e2" />
 
 <img width="286" height="30" alt="Screenshot 2026-08-25 093743" src="https://github.com/user-attachments/assets/e474f1b4-1174-4e19-928b-0adcebbbbcd0" />
@@ -117,6 +117,12 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 <img width="375" height="75" alt="Screenshot 2026-11-02 193015" src="https://github.com/user-attachments/assets/ac352eb7-725c-48a7-a984-518b1b585bec" />
 
 <img width="614" height="66" alt="Screenshot 2026-11-02 193022" src="https://github.com/user-attachments/assets/9b3d76dd-6189-4ee7-bff5-35954ad4e8d6" />
+
+<img width="303" height="56" alt="Screenshot 2026-12-24 122854" src="https://github.com/user-attachments/assets/2dd73b2d-3c07-4169-88ed-d58535a994aa" />
+
+<img width="324" height="29" alt="Screenshot 2026-12-24 123015" src="https://github.com/user-attachments/assets/a4b627a6-3da0-47aa-90ba-91913e325c12" />
+
+
 </details>
 
 
