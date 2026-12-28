@@ -108,9 +108,14 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 
 
-<img width="500" height="500" alt="HYd00iKa4AA6KWR" src="https://github.com/user-attachments/assets/50ab1248-db8f-4332-90d8-bfa241962b5b" />
+<img width="119" height="125" alt="Usergear" src="https://github.com/user-attachments/assets/28ba26d4-b270-4f3f-b9be-ec5b08999a7e" />
 
 
- $\text{\color{#B48C71}HAPPY CHRISTMAS GUYSS HII GUYS IM SO JOLLY GUYS!!}$ 
+$\text{\color{#0029ff}I've}$ 
 
+$\text{\color{#0029ff}Been}$ 
+
+$\text{\color{#0029ff}Expecting}$ 
+
+$\text{\color{#0029ff}You.}$ 
 <img width="1704" height="188" alt="tumblr_bdcf78c1ace43c6193b2ef85c3012019_d73fa90a_2048" src="https://github.com/user-attachments/assets/1cdd16ac-576b-46a6-816b-fbb1618abe1c" />
