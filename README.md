@@ -79,7 +79,7 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 
 <details>
-<summary> $\text{\color{#855C5A} Nominations collectin! Old one removed.}$ </summary><br>
+<summary> $\text{\color{#00199a} Nominations collectin! Old one removed.}$ </summary><br>
 
 <img width="295" height="54" alt="Screenshot 2026-08-04 171602" src="https://github.com/user-attachments/assets/b5ebeade-0555-4ce6-8902-87305ad293b7" />
 
