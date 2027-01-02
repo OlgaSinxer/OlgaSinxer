@@ -103,6 +103,8 @@ $\text{\color{#C9B4A9}Low quality animation by me! XP}$
 
 <img width="325" height="43" alt="Screenshot 2026-12-24 125546" src="https://github.com/user-attachments/assets/d8eb9f3b-73eb-4940-9e43-08ae46ad9664" />
 
+<img width="390" height="28" alt="Screenshot 2027-01-02 093921" src="https://github.com/user-attachments/assets/2d0dd9eb-b59a-4964-991a-41b8af91e2c8" />
+
 </details>
 
 
